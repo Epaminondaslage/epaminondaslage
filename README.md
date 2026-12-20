@@ -67,6 +67,7 @@ São mais de 70 repositórios próprios. Para não se perder neles, este é o ma
 
 | Projeto | Sobre |
 |---|---|
+| **[flip-clock](https://github.com/Epaminondaslage/flip-clock)** | Relógio de mesa com dígitos que viram como as plaquetas de um relógio flip mecânico. ESP32-S3 Supermini com tela ST7789 de 1,14", hora por NTP e animação feita em LVGL 8.3.11 com LovyanGFX |
 | **[my-Harness-Library](https://github.com/Epaminondaslage/my-Harness-Library)** | Inventário auto-hospedado de tudo que uma instalação do Claude Code carrega: skills, agents, comandos, plugins e MCPs. Tem editor Markdown no navegador. Python de biblioteca padrão, sem dependências |
 | **[my-skill-agents-library](https://github.com/Epaminondaslage/my-skill-agents-library)** | Catálogo auto-hospedado de skills/agents/comandos/MCPs/plugins que ainda estou avaliando. Tem status (candidata/aprovada/rejeitada), classificação automática por tipo e propósito e dados reais do GitHub. Irmão do my-Harness-Library, mesma stack |
 | **[guia-cicd-github-actions](https://github.com/Epaminondaslage/guia-cicd-github-actions)** | Guia pessoal de CI/CD com GitHub Actions, runners self-hosted e IA no pipeline |
